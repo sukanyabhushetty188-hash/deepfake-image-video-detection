@@ -1,0 +1,18 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Dataset
+dfdc-data/
+
+# Uploaded files and generated reports
+static/uploads/*
+static/reports/*
+
+# Secret files
+.env
+.env.*
